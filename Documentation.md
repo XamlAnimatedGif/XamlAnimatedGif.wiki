@@ -14,18 +14,44 @@ After you have installed XamlAnimatedGif, add an XAML namespace mapping for the 
 
 - WPF
 
-        xmlns:gif="https://github.com/XamlAnimatedGif/XamlAnimatedGif"
-
+    ```xaml
+    xmlns:gif="https://github.com/XamlAnimatedGif/XamlAnimatedGif"
+    ```
     or
-
-        xmlns:gif="clr-namespace:XamlAnimatedGif;assembly=XamlAnimatedGif"
+    ```xaml
+    xmlns:gif="clr-namespace:XamlAnimatedGif;assembly=XamlAnimatedGif"
+    ```
 
 - WinRT or Universal Windows Platform
 
-        xmlns:gif="using:XamlAnimatedGif"
+    ```xaml
+    xmlns:gif="using:XamlAnimatedGif"
+    ```
 
 To display an animated GIF, place an `Image` control in your XAML, and set the `AnimationBehavior.SourceUri` property to the URI* of the GIF image:
 
-    <Image gif:AnimationBehavior.SourceUri="Images/loading.gif" />
+```xaml
+<Image gif:AnimationBehavior.SourceUri="Images/loading.gif" />
+```
 
 That's it! You can of course set other properties of the `Image` control as usual -- just don't set the `Source` property, as it would conflict with the one set by XamlAnimatedGif.
+
+# Choosing the GIF image to display
+
+There are two way of setting a GIF image:
+
+- The `SourceUri` property accepts the following URI schemes:
+
+    | URI scheme            | WPF                | WinRT/UWP          | Comments                    |
+    |:----------------------|:------------------:|:------------------:|:----------------------------|
+    | `http://`, `https://` | :white_check_mark: | :white_check_mark: | Images first will be downloaded to a local temporary file |
+    | `file://'             | :white_check_mark: | :white_check_mark: |                             |
+    | `pack://`             | :white_check_mark: |                    |                             |
+    | `ms-appx:`            |                    | :white_check_mark: |                             |
+    | `ms-appdata:`         |                    | :white_check_mark: |                             |
+    | `ms-resource:`        |                    | :white_check_mark: |                             |
+
+    Note that relative URI are supported, provided that the `BaseUri` is available (virtually always for in XAML, but not for e.g. an image created from code-behind).
+
+- The `SourceStream` property accepts any **seekable** stream. In other words, you can use e.g. a file or memory stream, but not a network stream, because it doesn't support seeking to a specific position.
+
