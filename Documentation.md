@@ -69,13 +69,13 @@ You can force a specific repeat count by setting the `RepeatBehavior` property. 
 
 ```xaml
 <Image gif:AnimationBehavior.SourceUri="Images/loading.gif"
-       gif:AnimationBehavior.RepeatBehavior="3x" /> <!-- repeat 3 times !>
+       gif:AnimationBehavior.RepeatBehavior="3x" /> <!-- repeat 3 times -->
 
 <Image gif:AnimationBehavior.SourceUri="Images/loading.gif"
-       gif:AnimationBehavior.RepeatBehavior="0:0:10" /> <!-- repeat for 10 seconds !>
+       gif:AnimationBehavior.RepeatBehavior="0:0:10" /> <!-- repeat for 10 seconds -->
 
 <Image gif:AnimationBehavior.SourceUri="Images/loading.gif"
-       gif:AnimationBehavior.RepeatBehavior="Forever" /> <!-- repeat forever !>
+       gif:AnimationBehavior.RepeatBehavior="Forever" /> <!-- repeat forever -->
 ```
 
 You can also set the repeat behavior from code:
