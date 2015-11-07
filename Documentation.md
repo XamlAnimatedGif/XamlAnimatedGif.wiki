@@ -1,6 +1,4 @@
-# XamlAnimatedGif documentation
-
-## Installation
+# Installation
 
 Currently, the only supported way to install XamlAnimatedGif into your project is to use the [NuGet package](https://www.nuget.org/packages/XamlAnimatedGif/). Just use the package manager dialog, or install it from the package manager console:
 
@@ -10,7 +8,7 @@ If there is enough demand for it, I will also publish the binaries directly, but
 
 Alternatively, you can build XamlAnimatedGif from the source, and reference the binaries directly.
 
-## Basic usage
+# Basic usage
 
 After you have installed XamlAnimatedGif, add an XAML namespace mapping for the library in your `Window`/`Page`/`UserControl`/whatever:
 
