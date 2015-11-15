@@ -38,14 +38,14 @@ That's it! You can of course set other properties of the `Image` control as usua
 
 # Choosing the GIF image to display
 
-There are two way of setting a GIF image:
+There are two ways of setting a GIF image:
 
 - The `SourceUri` property accepts the following URI schemes:
 
     | URI scheme            | WPF                | WinRT/UWP          | Comments                    |
     |:----------------------|:------------------:|:------------------:|:----------------------------|
     | `http://`, `https://` | :white_check_mark: | :white_check_mark: | Images first will be downloaded to a local temporary file |
-    | `file://'             | :white_check_mark: | :white_check_mark: |                             |
+    | `file://`             | :white_check_mark: | :white_check_mark: |                             |
     | `pack://`             | :white_check_mark: |                    |                             |
     | `ms-appx:`            |                    | :white_check_mark: |                             |
     | `ms-appdata:`         |                    | :white_check_mark: |                             |
