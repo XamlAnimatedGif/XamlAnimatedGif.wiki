@@ -44,7 +44,7 @@ There are two ways of setting a GIF image:
 
     | URI scheme            | WPF                | WinRT/UWP          | Comments                    |
     |:----------------------|:------------------:|:------------------:|:----------------------------|
-    | `http://`, `https://` | :white_check_mark: | :white_check_mark: | Images first will be downloaded to a local temporary file |
+    | `http://`, `https://` | :white_check_mark: | :white_check_mark: | Images will first be downloaded to a local temporary file |
     | `file://`             | :white_check_mark: | :white_check_mark: |                             |
     | `pack://`             | :white_check_mark: |                    |                             |
     | `ms-appx:`            |                    | :white_check_mark: |                             |
