@@ -51,7 +51,7 @@ There are two ways of setting a GIF image:
     | `ms-appdata:`         |                    | :white_check_mark: |                             |
     | `ms-resource:`        |                    | :white_check_mark: |                             |
 
-    Note that relative URIs are supported, provided that the `BaseUri` is available (virtually always for in XAML, but not for e.g. an image created from code-behind).
+    Note that relative URIs are supported, provided that the `BaseUri` is available (virtually always for `Image` controls declared in XAML, but not for e.g. an `Image` created from code-behind).
 
     You can set the `SourceUri` property from XAML with a hard-coded value (as shown in the first example), or by binding it to a property of the `DataContext`. You can also set it from code:
 
