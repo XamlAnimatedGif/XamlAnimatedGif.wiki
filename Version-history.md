@@ -1,3 +1,7 @@
+# 1.1.4
+
+- Fixed #74: designer crash when the image doesn't exist
+
 # 1.1.3
 
 - Fixed #71: rendering error when frame has an invalid size
