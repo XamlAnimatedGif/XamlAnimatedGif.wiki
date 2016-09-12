@@ -1,3 +1,7 @@
+# 1.1.5
+
+- Fixed #78: crash due to a `NullReferenceException` on the finalizer thread
+
 # 1.1.4
 
 - Fixed #74: designer crash when the image doesn't exist
