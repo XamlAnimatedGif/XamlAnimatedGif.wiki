@@ -1,3 +1,13 @@
+# 1.1.7
+
+- Fixed #91: fallback to a static image wasn't working on UWP
+
+# 1.1.6
+
+- Fixed #77
+  - changing `RepeatBehavior` was causing the animation to be reinitialized
+  - `Animator` was incorrectly disposing the stream provided by the user
+
 # 1.1.5
 
 - Fixed #78: crash due to a `NullReferenceException` on the finalizer thread
