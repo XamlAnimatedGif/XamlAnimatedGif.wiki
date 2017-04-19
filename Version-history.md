@@ -1,3 +1,7 @@
+# 1.1.8
+
+- Fixed #62: seek to beginning of stream before loading GIF; ensure stream is seekable.
+
 # 1.1.7
 
 - Fixed #91: fallback to a static image wasn't working on UWP
