@@ -1,3 +1,8 @@
+# 1.1.9
+
+- Fixed #98: support for corrupted GIFs with extraneous bytes between blocks.
+- Minor performance improvements (allocate byte buffers less often)
+
 # 1.1.8
 
 - Fixed #62: seek to beginning of stream before loading GIF; ensure stream is seekable.
