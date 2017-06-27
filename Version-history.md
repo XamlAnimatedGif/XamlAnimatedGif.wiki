@@ -1,3 +1,7 @@
+# 1.1.10
+
+- Fixed #105: a false `EndOfStreamException` was sometimes thrown during rendering.
+
 # 1.1.9
 
 - Fixed #98: support for corrupted GIFs with extraneous bytes between blocks.
