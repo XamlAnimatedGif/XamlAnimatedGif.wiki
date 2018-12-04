@@ -1,3 +1,7 @@
+# 1.2.0
+
+- Fixed #68: Expose the AnimationCompleted event on AnimationBehavior (thanks to @alexbereznikov!)
+
 # 1.1.10
 
 - Fixed #105: a false `EndOfStreamException` was sometimes thrown during rendering.
