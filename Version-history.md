@@ -1,3 +1,7 @@
+# 1.2.1
+
+- Fixed #114: animation runs after image was unloaded when it's unloaded before the animation has finished loading
+
 # 1.2.0
 
 - Fixed #68: Expose the AnimationCompleted event on AnimationBehavior (thanks to @alexbereznikov!)
