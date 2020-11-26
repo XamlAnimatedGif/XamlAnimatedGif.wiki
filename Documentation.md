@@ -12,21 +12,9 @@ Alternatively, you can build XamlAnimatedGif from the source, and reference the 
 
 After you have installed XamlAnimatedGif, add an XAML namespace mapping for the library in your `Window`/`Page`/`UserControl`/whatever:
 
-- WPF
-
-    ```xaml
-    xmlns:gif="https://github.com/XamlAnimatedGif/XamlAnimatedGif"
-    ```
-    or
-    ```xaml
-    xmlns:gif="clr-namespace:XamlAnimatedGif;assembly=XamlAnimatedGif"
-    ```
-
-- WinRT or Universal Windows Platform
-
-    ```xaml
-    xmlns:gif="using:XamlAnimatedGif"
-    ```
+```xaml
+xmlns:gif="https://github.com/XamlAnimatedGif/XamlAnimatedGif"
+```
 
 To display an animated GIF, place an `Image` control in your XAML, and set the `AnimationBehavior.SourceUri` property to the URI* of the GIF image:
 
@@ -42,14 +30,11 @@ There are two ways of setting a GIF image:
 
 - The `SourceUri` property accepts the following URI schemes:
 
-    | URI scheme            | WPF                | WinRT/UWP          | Comments                    |
-    |:----------------------|:------------------:|:------------------:|:----------------------------|
-    | `http://`, `https://` | :white_check_mark: | :white_check_mark: | Images will first be downloaded to a local temporary file |
-    | `file://`             | :white_check_mark: | :white_check_mark: |                             |
-    | `pack://`             | :white_check_mark: |                    |                             |
-    | `ms-appx:`            |                    | :white_check_mark: |                             |
-    | `ms-appdata:`         |                    | :white_check_mark: |                             |
-    | `ms-resource:`        |                    | :white_check_mark: |                             |
+    | URI scheme            | Supported          | Comments                    |
+    |:----------------------|:------------------:|:----------------------------|
+    | `http://`, `https://` | :white_check_mark: | Images will first be downloaded to a local temporary file |
+    | `file://`             | :white_check_mark: |                             |
+    | `pack://`             | :white_check_mark: |                             |
 
     Note that relative URIs are supported, provided that the `BaseUri` is available (virtually always for `Image` controls declared in XAML, but not for e.g. an `Image` created from code-behind).
 
